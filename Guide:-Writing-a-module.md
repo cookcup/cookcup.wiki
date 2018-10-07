@@ -52,4 +52,4 @@ CookCup.extends(function () {
 })
 ```
 
-Note that we always loop the elements (`for (let element of this) {}`) to apply the changes for all.
+Note that we always loop the elements to apply the changes for all.
