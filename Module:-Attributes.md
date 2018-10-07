@@ -1,5 +1,12 @@
 # Module: Attributes
 
+These methods handle with HTML attributes.
+
+1. [`getAttribute(attribute)`](#getattributeattribute)
+2. [`hasAttribute(attributes)`](#hasattributeattributes)
+3. [`removeAttribute(attributes)`](#removeattributeattributes)
+4. [`setAttribute(attributes, value)`](#setattributeattributes-value)
+
 Each example show an `elements` variable which can be defined by:
 
 ```javascript
