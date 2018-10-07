@@ -7,7 +7,7 @@ These are the built-in public methods.
 3. [`.index(index)`](#indexindex)
 4. [`.last()`](#last)
 
-Each example implements an `elements` variable which can be defined by:
+Each example show an `elements` variable which can be defined by:
 
 ```javascript
 const elements = new c('div')
@@ -36,6 +36,8 @@ Return element by the index.
 ```javascript
 elements.index(2)
 ```
+
+This example will return the third element, because the index starts at 0.
 
 ## `.last()`
 
