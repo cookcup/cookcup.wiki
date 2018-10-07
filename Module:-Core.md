@@ -1,6 +1,6 @@
 # Module: Core
 
-This is the built-in public methods.
+These are the built-in public methods.
 
 1. [`.find(selector)`](#findselector)
 2. [`.first()`](#first)
