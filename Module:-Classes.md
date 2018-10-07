@@ -15,7 +15,7 @@ const elements = new c('div')
 
 ## `addClass(classes)`
 
-Set one or more classes to elements.
+Set one or many classes to elements.
 
 ```javascript
 elements.addClass('first', 'second')
@@ -23,7 +23,7 @@ elements.addClass('first', 'second')
 
 ## `hasClass(classes)`
 
-Test if has all classes inside elements.
+Test if has all classes in the elements.
 
 ```javascript
 elements.hasClass('first', 'second')
@@ -33,7 +33,7 @@ The test only will return `true` if all elements has all classes.
 
 ## `removeClass(classes)`
 
-Remove one or more classes from elements.
+Remove one or many classes from elements.
 
 ```javascript
 elements.removeClass('first', 'second')
