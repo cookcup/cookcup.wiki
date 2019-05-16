@@ -1,56 +1,49 @@
 # Module: Classes
 
-These methods implements the `classList` property.
-
-1. [`addClass(classes)`](#addclassclasses)
-2. [`hasClass(classes)`](#hasclassclasses)
-3. [`removeClass(classes)`](#removeclassclasses)
-4. [`toggleClass(className, force)`](#toggleclassclassname-force)
-
-Each example show an `elements` variable which can be defined by:
+First, import the `classes` module.
 
 ```javascript
-const elements = new c('div')
+import { classes } from 'cookcup'
 ```
 
-## `addClass(classes)`
+Now, the `add`, `has`, `remove` and `toggle` methods implements the `classList` property and are available to handle HTML classes.
+
+## `add`
 
 Set one or many classes to elements.
 
 ```javascript
-elements.addClass('first', 'second')
+classes('div').add('first', 'second')
 ```
 
-## `hasClass(classes)`
+## `has`
 
-Test if has all classes in the elements.
+Test if has all classes in all elements.
 
 ```javascript
-elements.hasClass('first', 'second')
+classes('div').has('first', 'second')
 ```
 
-The test only will return `true` if all elements has all classes.
-
-## `removeClass(classes)`
+## `remove`
 
 Remove one or many classes from elements.
 
 ```javascript
-elements.removeClass('first', 'second')
+classes('div').remove('first', 'second')
 ```
 
-## `toggleClass(className, force)`
+## `toggle`
 
 Toggle a single class for all elements.
 
 ```javascript
-elements.toggleClass('single')
+classes('div').toggle('single')
 ```
 
 The second parameter is `force`, which expect a `Boolean` value. The class will be added always when `force` is `true` and remove if `false`. 
 
 ```javascript
-elements.toggleClass('single', Math.random() < 0.5)
+classes('div').toggle('single', Math.random() < 0.5)
 ```
 
 In the above example the `force` parameter is a condition that returns `true` or `false` randomically.
