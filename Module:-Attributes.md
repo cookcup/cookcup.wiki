@@ -1,56 +1,51 @@
 # Module: Attributes
 
-These methods handle with HTML attributes.
-
-1. [`getAttribute(attribute)`](#getattributeattribute)
-2. [`hasAttribute(attributes)`](#hasattributeattributes)
-3. [`removeAttribute(attributes)`](#removeattributeattributes)
-4. [`setAttribute(attributes, value)`](#setattributeattributes-value)
-
-Each example show an `elements` variable which can be defined by:
+First, import `attributes` module.
 
 ```javascript
-const elements = new c('a')
+import { attributes } from 'cookcup'
 ```
 
-## `getAttribute(attribute)`
+Now, the `get`, `has`, `remove` and `set` methods are available to handle HTML attributes.
+
+## `get`
 
 Return the attribute value for the first element only.
 
 ```javascript
-elements.getAttribute('href')
+attributes('a').get('href')
 ```
 
-## `hasAttribute(attributes)`
+## `has`
 
-Test if has all attributes in the elements.
+Test if has all attributes in the elements and return `true` or `false`.
 
 ```javascript
-elements.hasAttribute('href', 'target')
+attributes('a').has('href', 'target')
 ```
 
-The test only will return `true` if all elements has all attributes.
+Note it will return `true` only if all elements has all attributes.
 
-## `removeAttribute(attributes)`
+## `remove`
 
 Remove one or many attributes from elements.
 
 ```javascript
-elements.removeAttribute('href', 'target')
+attributes('a').remove('href', 'target')
 ```
 
-## `setAttribute(attributes, value)`
+## `set`
 
-Set one or many attributes for elements.
+Set or update attributes for elements.
 
 ```javascript
-elements.setAttribute('target', '_blank')
+attributes('a').set('target', '_blank')
 ```
 
 For many attributes, use an object.
 
 ```javascript
-elements.setAttribute({
+attributes('a').set({
   href: 'https://www.example.com',
   target: '_blank'
 })
