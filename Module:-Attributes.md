@@ -1,6 +1,6 @@
 # Module: Attributes
 
-First, import `attributes` module.
+First, import the `attributes` module.
 
 ```javascript
 import { attributes } from 'cookcup'
@@ -10,7 +10,7 @@ Now, the `get`, `has`, `remove` and `set` methods are available to handle HTML a
 
 ## `get`
 
-Return the attribute value for the first element only.
+Return the attribute value for the **first** element only.
 
 ```javascript
 attributes('a').get('href')
@@ -18,7 +18,7 @@ attributes('a').get('href')
 
 ## `has`
 
-Test if has all attributes in the elements and return `true` or `false`.
+Test if has all attributes in the all elements and return `true` or `false`.
 
 ```javascript
 attributes('a').has('href', 'target')
