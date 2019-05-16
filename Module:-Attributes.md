@@ -24,8 +24,6 @@ Test if has all attributes in the all elements and return `true` or `false`.
 attributes('a').has('href', 'target')
 ```
 
-Note it will return `true` only if all elements has all attributes.
-
 ## `remove`
 
 Remove one or many attributes from elements.
